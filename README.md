@@ -23,8 +23,8 @@ O mesmo sistema de clínica veterinária, construído três vezes. Cada versão 
 | | Projeto | O que mostra |
 | --- | --- | --- |
 | 1 | [**vetsys-cli**](https://github.com/0xluangabriel/vetsys-cli) | Python puro: modelagem de dados relacionais com listas e JSON, validação de entrada e exclusão em cascata |
-| 2 | [**vetsys-api**](https://github.com/0xluangabriel/vetsys-api) | API REST com FastAPI e MySQL: JWT, controle de acesso por perfil, proteção contra IDOR, 32 testes com pytest, CI no GitHub Actions, Docker e migrações com Alembic |
-| 3 | [**vetsys-assistant**](https://github.com/0xluangabriel/vetsys-assistant) | Agente de IA com RAG e ferramentas que consultam a vetsys-api com o token do usuário, avaliado com 21 casos automáticos |
+| 2 | [**vetsys-api**](https://github.com/0xluangabriel/vetsys-api) | API REST com FastAPI e MySQL: JWT, controle de acesso por perfil, proteção contra IDOR, 32 testes com pytest, Docker, migrações com Alembic e CI/CD no GitHub Actions (Ruff, testes e publicação da imagem no GHCR) |
+| 3 | [**vetsys-assistant**](https://github.com/0xluangabriel/vetsys-assistant) | Agente de IA com RAG e ferramentas que consultam a vetsys-api com o token do usuário, avaliado com 21 casos automáticos e com testes com mock no CI |
 
 ## Tecnologias
 
@@ -33,7 +33,8 @@ O mesmo sistema de clínica veterinária, construído três vezes. Cada versão 
 | Linguagens | Python, SQL, PHP, HTML, CSS |
 | Back-end | FastAPI, SQLModel, Pydantic, APIs REST |
 | Bancos de dados | PostgreSQL, MySQL, MariaDB, SQLite |
-| Testes e entrega | pytest, Docker, Docker Compose, GitHub Actions, Alembic |
+| Testes e qualidade | pytest, Ruff |
+| Entrega | Docker, Docker Compose, GitHub Actions (CI/CD), GitHub Container Registry, Alembic |
 | IA | LangChain, LangGraph, RAG, Chroma, Google Gemini |
 | Sistemas | Linux, Windows, Windows Server |
 | Ferramentas | Git, GitHub, uv, VS Code |
@@ -45,7 +46,7 @@ Administrei um banco **PostgreSQL com mais de 100 mil usuários**, no Supabase: 
 ## Estudando agora
 
 - **Concorrência e transações:** impedir que duas requisições simultâneas reservem o mesmo horário
-- **Qualidade de código:** Ruff e mypy no pipeline de integração contínua
+- **Deploy automatizado:** levar a imagem publicada no CI até uma VM Linux na nuvem
 - **Segurança em sistemas com IA:** prompt injection e controle de acesso em agentes
 
 ---
